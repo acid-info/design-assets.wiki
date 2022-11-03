@@ -13,7 +13,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Logos mark. Our
 
 ## Primary Mark
 
-![Logos primary mark - black ](Logos%205aada7bff71b4fc1a3cf4b93d99e1da3/Logos-Mark-Black.png)
+![Logos primary mark - black ](https://github.com/acid-info/brand-assets-test/blob/master/Logos%205aada7bff71b4fc1a3cf4b93d99e1da3/Logos-Mark-Black.png)
 
 Logos primary mark - black 
 
