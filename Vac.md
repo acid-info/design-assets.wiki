@@ -1,10 +1,3 @@
-# Vac
-
-Last Updated: November 1, 2022 1:31 PM
-version: v0
-
-<br/>
-
 # Brand Marks
 
 ### Choosing the right mark
@@ -17,11 +10,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Vac mark. Our m
 
 ## Primary Mark
 
-| ![Vac primary mark - black ](https://github.com/acid-info/design-assets/blob/assets-updates/vac/marks-Vac-Large-Black.png) |
-| -------------------------------------------------------------------------------------------------------------------------- |
-| Vac primary mark - black                                                                                                   |
-| [marks-Vac-Large-Black.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/marks-Vac-Large-Black.png)  |
-| [marks-vac-large-black.svg](https://github.com/acid-info/design-assets/blob/assets-updates/vac/marks-vac-large-black.svg)  |
+| ![Vac primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-mark-primary-black.png)  |
+| ----------------------------------------------------------------------------------------------------------------- |
+| Vac primary mark - black                                                                                          |
+| [vac-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-mark-primary-black.png) |
+| [vac-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-mark-primary-black.svg) |
 
 <br/>
 
@@ -33,11 +26,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Vac mark. Our m
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
 
-| ![Vac lockup mark - vertical - black ](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Notion-lockups_vertical-Vac-Large-Black.svg) | ![Vac lockup mark - vertical - white ](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Notion-lockups_vertical-Vac-Large-White.svg) |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Vac lockup mark - vertical - black                                                                                                                     | Vac lockup mark - vertical - white                                                                                                                     |
-| [vertical_lockups-vac-large-black.svg](https://github.com/acid-info/design-assets/blob/assets-updates/vac/vertical_lockups-vac-large-black.svg)        | [vertical_lockups-vac-large-white.svg](https://github.com/acid-info/design-assets/blob/assets-updates/vac/vertical_lockups-vac-large-white.svg)        |
-| [Vertical-Vac-Large-Black.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Vertical-Vac-Large-Black.png)                        | [Vertical-Vac-Large-White.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Vertical-Vac-Large-White.png)                        |
+| ![Vac lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-vertical-black.png) | ![Vac lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-vertical-white.png) |
+| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| Vac lockup - vertical - black                                                                                            | Vac lockup - vertical - white                                                                                            |
+| [vac-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-vertical-black.png)  | [vac-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-vertical-white.png)  |
+| [vac-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-vertical-black.svg)  | [vac-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-vertical-white.svg)  |
 
 <br/>
 
@@ -49,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Vac lockup mark - horizontal - black ](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Notion-lockups_horizontal-Vac-Default-Large-Black.svg)  | ![Vac lockup mark - horizontal - white ](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Notion-lockups_horizontal-Vac-Default-Large-White.svg)  |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vac lockup mark - horizontal - black                                                                                                                                | Vac lockup mark - horizontal - white                                                                                                                                |
-| [horizontal-Vac-Default-Large-Black.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/horizontal-Vac-Default-Large-Black.png)                 | [horizontal-Vac-Default-Large-White.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/horizontal-Vac-Default-Large-White.png)                 |
-| [horizontal_lockups-vac-default-large-black.svg](https://github.com/acid-info/design-assets/blob/assets-updates/vac/horizontal_lockups-vac-default-large-black.svg) | [horizontal_lockups-vac-default-large-white.svg](https://github.com/acid-info/design-assets/blob/assets-updates/vac/horizontal_lockups-vac-default-large-white.svg) |
+| ![Vac lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-horizontal-black.png) | ![Vac lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-horizontal-white.png) |
+| ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Vac lockup mark - horizontal - black                                                                                         | Vac lockup mark - horizontal - white                                                                                         |
+| [vac-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-horizontal-black.png)  | [vac-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-horizontal-white.png)  |
+| [vac-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-horizontal-black.svg)  | [vac-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-lockup-horizontal-white.svg)  |
 
 <br/>
 
@@ -67,7 +60,7 @@ When placing the logo, it's important that it's given enough space from other el
 
 If you need to define the unit of space, the best way is to measure the bottom of any given mark to the edge of the image or the baseline of the logotype in the lockup to the bottom edge of the image. This unit is the same across all of our marks.
 
-![Clearspace-Mark-Vac.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Clearspace-Mark-Vac.png)
+![vac-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-guide-clearspace-mark.png)
 
 <br/>
 
@@ -93,13 +86,13 @@ Hierarchy is determined by the placement order, the most important being left in
 
 Our asset library will be more robust in the future, but the images below are branded avatars social accounts, followed by a preview of how they will look on Twitter.
 
-![twitter-preview-vac.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/twitter-preview-vac.png)
+![twitter-preview-vac.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-preview-twitter.png)
 
-| ![Vac primary avatar](https://github.com/acid-info/design-assets/blob/assets-updates/vac/twitter-avatar-vac.png)    | ![Vac primary banner](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Banner-Vac-Twitter-1600x800.png)             |
-| ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Vac primary avatar                                                                                                  | Vac primary banner                                                                                                                    |
-| [twitter-avatar-vac.svg](https://github.com/acid-info/design-assets/blob/assets-updates/vac/twitter-avatar-vac.svg) | [Banner-Vac-Twitter-1600x800.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/Banner-Vac-Twitter-1600x800.png) |
-| [twitter-avatar-vac.png](https://github.com/acid-info/design-assets/blob/assets-updates/vac/twitter-avatar-vac.png) |
+| ![Vac primary avatar](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-avatar-twitter-white.png)          | ![Vac primary banner](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-banner-twitter-black.png)          |
+| --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Vac primary avatar                                                                                                    | Vac primary banner                                                                                                    |
+| [vac-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-avatar-twitter-white.svg) | [vac-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-banner-twitter-black.png) |
+| [vac-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/wiki/vac/vac-avatar-twitter-white.png) |
 
 <br/>
 
@@ -111,5 +104,3 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
-
-[Vac Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1extQeoMdbY2VZbTZH0sNKOM0AGMzpXjGsq9eG44zWjo/edit?usp=drivesdk)
