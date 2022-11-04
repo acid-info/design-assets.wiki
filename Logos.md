@@ -1,10 +1,3 @@
-# Logos
-
-Last Updated: November 1, 2022 1:31 PM
-version: v0
-
-<br/>
-
 # Brand Marks
 
 ### Choosing the right mark
@@ -17,11 +10,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Logos mark. Our
 
 ## Primary Mark
 
-| ![Logos primary mark - black ](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Logos-Mark-Black.png)       | ![Logos primary mark - white ](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Logos-Mark-White.png)       |
-| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Logos primary mark - black                                                                                                      | Logos primary mark - white                                                                                                      |
-| [marks-Logos-Large-Black.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/marks-Logos-Large-Black.png) | [marks-Logos-Large-White.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/marks-Logos-Large-White.png) |
-| [marks-logos-large-black.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/marks-logos-large-black.svg) | [marks-logos-large-white.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/marks-logos-large-white.svg) |
+| ![Logos primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-black.png)  | ![Logos primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-white.png)  |
+| ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| Logos primary mark - black                                                                                              | Logos primary mark - white                                                                                              |
+| [logos-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-black.png) | [logos-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-white.png) |
+| [logos-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-black.svg) | [logos-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-white.svg) |
 
 <br/>
 
@@ -33,11 +26,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Logos mark. Our
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
 
-| ![Logos lockup mark - vertical - black ](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Notion-lockups_vertical-Logos-Large-Black.svg) | ![Logos lockup mark - vertical - white ](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Notion-lockups_vertical-Logos-Large-White.svg) |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Logos lockup mark - vertical - black                                                                                                                         | Logos lockup mark - vertical - white                                                                                                                         |
-| [vertical_lockups-logos-large-black.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/vertical_lockups-logos-large-black.svg)        | [vertical_lockups-logos-large-white.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/vertical_lockups-logos-large-white.svg)        |
-| [Vertical-Logos-Large-Black.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Vertical-Logos-Large-Black.png)                        | [Vertical-Logos-Large-White.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Vertical-Logos-Large-White.png)                        |
+| ![Logos lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.png) | ![Logos lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.png) |
+| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
+| Logos lockup - vertical - black                                                                                                | Logos lockup - vertical - white                                                                                                |
+| [logos-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.png)  | [logos-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.png)  |
+| [logos-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.svg)  | [logos-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.svg)  |
 
 <br/>
 
@@ -49,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Logos lockup mark - horizontal - black ](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Notion-lockups_horizontal-Logos-Default-Large-Black.svg)  | ![Logos lockup mark - horizontal - white ](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Notion-lockups_horizontal-Logos-Default-Large-White.svg)  |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Logos lockup mark - horizontal - black                                                                                                                                    | Logos lockup mark - horizontal - white                                                                                                                                    |
-| [horizontal-Logos-Default-Large-Black.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/horizontal-Logos-Default-Large-Black.png)                 | [horizontal-Logos-Default-Large-White.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/horizontal-Logos-Default-Large-White.png)                 |
-| [horizontal_lockups-logos-default-large-black.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/horizontal_lockups-logos-default-large-black.svg) | [horizontal_lockups-logos-default-large-white.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/horizontal_lockups-logos-default-large-white.svg) |
+| ![Logos lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.png) | ![Logos lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.png) |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Logos lockup mark - horizontal - black                                                                                             | Logos lockup mark - horizontal - white                                                                                             |
+| [logos-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.png)  | [logos-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.png)  |
+| [logos-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.svg)  | [logos-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.svg)  |
 
 <br/>
 
@@ -67,7 +60,7 @@ When placing the logo, it's important that it's given enough space from other el
 
 If you need to define the unit of space, the best way is to measure the bottom of any given mark to the edge of the image or the baseline of the logotype in the lockup to the bottom edge of the image. This unit is the same across all of our marks.
 
-![Clearspace-Mark-Logos.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Clearspace-Mark-Logos.png)
+![logos-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-guide-clearspace-mark.png)
 
 <br/>
 
@@ -93,13 +86,13 @@ Hierarchy is determined by the placement order, the most important being left in
 
 Our asset library will be more robust in the future, but the images below are branded avatars social accounts, followed by a preview of how they will look on Twitter.
 
-![twitter-preview-logos.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/twitter-preview-logos.svg)
+![twitter-preview-logos.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-preview-twitter.png)
 
-| ![Logos primary avatar](https://github.com/acid-info/design-assets/blob/assets-updates/logos/twitter-avatar-logos.png)        | ![Logos primary banner](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Banner-Logos-Twitter-1600x800.png)                 |
-| ----------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-| Logos primary avatar                                                                                                          | Logos primary banner                                                                                                                            |
-| [twitter-avatar-logos.svg](https://github.com/acid-info/design-assets/blob/assets-updates/logos/twitter-avatar-logos.svg)     | [Banner-Logos-Twitter-1600x800.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/Banner-Logos-Twitter-1600x800%201.png) |
-| [twitter-avatar-logos.png](https://github.com/acid-info/design-assets/blob/assets-updates/logos/twitter-avatar-logos%201.png) |
+| ![Logos primary avatar](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-avatar-twitter-white.png)          | ![Logos primary banner](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-banner-twitter-black.png)          |
+| --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Logos primary avatar                                                                                                        | Logos primary banner                                                                                                        |
+| [logos-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-avatar-twitter-white.svg) | [logos-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-banner-twitter-black.png) |
+| [logos-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-avatar-twitter-white.png) |
 
 <br/>
 
@@ -111,5 +104,3 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
-
-[Logos Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1extQeoMdbY2VZbTZH0sNKOM0AGMzpXjGsq9eG44zWjo/edit?usp=drivesdk)
