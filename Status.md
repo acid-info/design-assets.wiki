@@ -26,9 +26,9 @@ Please do not edit, change, distort, recolor, or reconfigure the Status mark. Ou
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
 
-| ![Status lockup mark - vertical - black](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-black.png) | ![Status lockup mark - vertical - white](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-white.png) |
+| ![Status lockup - vertical - black](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-black.png) | ![Status lockup - vertical - white](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-white.png) |
 | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Status lockup mark - vertical - black                                                                                                   | Status lockup mark - vertical - white                                                                                                   |
+| Status lockup - vertical - black                                                                                                   | Status lockup mark - vertical - white                                                                                                   |
 | [status-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-black.png)       | [status-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-white.png)       |
 | [status-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-black.svg)       | [status-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-vertical-white.svg)       |
 
@@ -42,7 +42,7 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Status lockup mark - horizontal - black](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-horizontal-primary-black.png) | ![Status lockup mark - horizontal - white](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-horizontal-primary-white.png) |
+| ![Status lockup mark - horizontal - black](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-horizontal-black.png) | ![Status lockup mark - horizontal - white](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-horizontal-white.png) |
 | --------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Status lockup mark - horizontal - black                                                                                                             | Status lockup mark - horizontal - white                                                                                                             |
 | [status-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-horizontal-black.png)               | [status-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/tests/status/status-lockup-horizontal-white.png)               |
