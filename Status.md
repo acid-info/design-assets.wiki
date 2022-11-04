@@ -2,7 +2,6 @@
 
 ![Status primary banner](https://github.com/acid-info/design-assets/blob/wikis/status/Banner-status-Twitter-1600x800.png)
 
-Last Updated: November 1, 2022 1:31 PM
 version: v0
 
 <br/>
