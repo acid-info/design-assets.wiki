@@ -14,7 +14,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Status mark. Ou
 | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Status primary mark - black                                                                                                 | Status primary mark - white                                                                                                 |
 | [status-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/tests/status/status-mark-primary-black.png) | [status-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/tests/status/status-mark-primary-white.png) |
-| [status-mark-large-black.svg](https://github.com/acid-info/design-assets/blob/tests/status/status-mark-large-black.svg)     | [status-mark-large-white.svg](https://github.com/acid-info/design-assets/blob/tests/status/status-mark-large-white.svg)     |
+| [status-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/tests/status/status-mark-primary-black.svg) | [status-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/tests/status/status-mark-primary-white.svg) |
 
 <br/>
 
