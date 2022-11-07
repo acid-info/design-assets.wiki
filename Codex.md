@@ -10,7 +10,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Codex mark. Our
 
 ## Primary Mark
 
-| ![Codex primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-notion-black.svg)  | ![Codex primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-notion-white.svg)  |
+| ![Codex primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-display-black.svg)  | ![Codex primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-display-white.svg)  |
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Codex primary mark - black                                                                                              | Codex primary mark - white                                                                                              |
 | [codex-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-black.png) | [codex-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-white.png) |
@@ -26,11 +26,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Codex mark. Our
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Codex lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-notion-black.svg) | ![Codex lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-notion-white.svg) |
-| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Codex lockup - vertical - black                                                                                                | Codex lockup - vertical - white                                                                                                |
-| [codex-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.png)  | [codex-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.png)  |
-| [codex-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.svg)  | [codex-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.svg)  |
+| ![Codex lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-display-black.svg) | ![Codex lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-display-white.svg) |
+| -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Codex lockup - vertical - black                                                                                                        | Codex lockup - vertical - white                                                                                                        |
+| [codex-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.png)          | [codex-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.png)          |
+| [codex-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.svg)          | [codex-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-notion-black.svg) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-notion-white.svg) |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Codex lockup mark - horizontal - black                                                                                             | Codex lockup mark - horizontal - white                                                                                             |
-| [codex-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.png)  | [codex-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.png)  |
-| [codex-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.svg)  | [codex-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.svg)  |
+| ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-display-black.svg) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-display-white.svg) |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Codex lockup mark - horizontal - black                                                                                                     | Codex lockup mark - horizontal - white                                                                                                     |
+| [codex-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.png)          | [codex-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.png)          |
+| [codex-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.svg)          | [codex-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.svg)          |
 
 <br/>
 
