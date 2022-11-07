@@ -40,7 +40,7 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 ## Lockup - Horizontal
 
-When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
+When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used stacked vertically.
 
 | ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-notion-black.svg) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-notion-white.svg) |
 | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
