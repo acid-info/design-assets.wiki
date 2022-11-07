@@ -2,7 +2,7 @@
 
 ### Choosing the right mark
 
-Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup. Finally, we have created lockups for use in small applications, where simply shrinking down will make the features illegible. Only use these lockups (the name includes the prefix ‘small’) for sizes below 40px.
+Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup.
 
 Please do not edit, change, distort, recolor, or reconfigure the Logos mark. Our mark is the primary brand element on our own properties, such as our websites and products.
 
@@ -10,7 +10,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Logos mark. Our
 
 ## Primary Mark
 
-| ![Logos primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-black.png)  | ![Logos primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-white.png)  |
+| ![Logos primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-display-black.svg)  | ![Logos primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-display-white.svg)  |
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Logos primary mark - black                                                                                              | Logos primary mark - white                                                                                              |
 | [logos-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-black.png) | [logos-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-mark-primary-white.png) |
@@ -24,13 +24,13 @@ Please do not edit, change, distort, recolor, or reconfigure the Logos mark. Our
 
 ## Lockup - Vertical
 
-When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
+When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Logos lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.png) | ![Logos lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.png) |
-| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| Logos lockup - vertical - black                                                                                                | Logos lockup - vertical - white                                                                                                |
-| [logos-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.png)  | [logos-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.png)  |
-| [logos-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.svg)  | [logos-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.svg)  |
+| ![Logos lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-display-black.svg) | ![Logos lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-display-white.svg) |
+| -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Logos lockup - vertical - black                                                                                                        | Logos lockup - vertical - white                                                                                                        |
+| [logos-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.png)          | [logos-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.png)          |
+| [logos-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-black.svg)          | [logos-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Logos lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.png) | ![Logos lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.png) |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| Logos lockup mark - horizontal - black                                                                                             | Logos lockup mark - horizontal - white                                                                                             |
-| [logos-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.png)  | [logos-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.png)  |
-| [logos-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.svg)  | [logos-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.svg)  |
+| ![Logos lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-display-black.svg) | ![Logos lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-display-white.svg) |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| Logos lockup mark - horizontal - black                                                                                                     | Logos lockup mark - horizontal - white                                                                                                     |
+| [logos-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.png)          | [logos-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.png)          |
+| [logos-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-black.svg)          | [logos-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/logos/logos-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -104,3 +104,5 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
+
+[Logos Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1extQeoMdbY2VZbTZH0sNKOM0AGMzpXjGsq9eG44zWjo/edit#slide=id.g158930d3f51_0_105)
