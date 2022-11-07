@@ -26,7 +26,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Codex mark. Our
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
 
-| ![Codex lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.png) | ![Codex lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.png) |
+| ![Codex lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-notion-black.svg) | ![Codex lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-notion-white.svg) |
 | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | Codex lockup - vertical - black                                                                                                | Codex lockup - vertical - white                                                                                                |
 | [codex-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.png)  | [codex-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.png)  |
@@ -42,7 +42,7 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.png) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.png) |
+| ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-notion-black.svg) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-notion-white.svg) |
 | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | Codex lockup mark - horizontal - black                                                                                             | Codex lockup mark - horizontal - white                                                                                             |
 | [codex-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.png)  | [codex-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.png)  |
@@ -104,3 +104,5 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
+
+[Codex Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1S8QlrBNOm5GxtJJR1re_bwa9vqMv1BRVkniymaRSrIc/edit#slide=id.g11df1753221_0_0)
