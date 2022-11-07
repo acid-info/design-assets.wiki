@@ -2,7 +2,7 @@
 
 ### Choosing the right mark
 
-Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup. Finally, we have created lockups for use in small applications, where simply shrinking down will make the features illegible. Only use these lockups (the name includes the prefix ‘small’) for sizes below 40px.
+Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup.
 
 Please do not edit, change, distort, recolor, or reconfigure the Waku mark. Our mark is the primary brand element on our own properties, such as our websites and products.
 
@@ -10,7 +10,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Waku mark. Our 
 
 ## Primary Mark
 
-| ![Waku primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-black.png)  | ![Waku primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-white.png)  |
+| ![Waku primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-display-black.svg)  | ![Waku primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-display-white.svg)  |
 | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | Waku primary mark - black                                                                                            | Waku primary mark - white                                                                                            |
 | [waku-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-black.png) | [waku-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-white.png) |
@@ -24,13 +24,13 @@ Please do not edit, change, distort, recolor, or reconfigure the Waku mark. Our 
 
 ## Lockup - Vertical
 
-When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
+When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Waku lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.png) | ![Waku lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.png) |
-| --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| Waku lockup - vertical - black                                                                                              | Waku lockup - vertical - white                                                                                              |
-| [waku-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.png)  | [waku-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.png)  |
-| [waku-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.svg)  | [waku-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.svg)  |
+| ![Waku lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-display-black.svg) | ![Waku lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-display-white.svg) |
+| ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Waku lockup - vertical - black                                                                                                      | Waku lockup - vertical - white                                                                                                      |
+| [waku-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.png)          | [waku-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.png)          |
+| [waku-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.svg)          | [waku-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Waku lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.png) | ![Waku lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.png) |
-| ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Waku lockup mark - horizontal - black                                                                                           | Waku lockup mark - horizontal - white                                                                                           |
-| [waku-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.png)  | [waku-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.png)  |
-| [waku-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.svg)  | [waku-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.svg)  |
+| ![Waku lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-display-black.svg) | ![Waku lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-display-white.svg) |
+| --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| Waku lockup mark - horizontal - black                                                                                                   | Waku lockup mark - horizontal - white                                                                                                   |
+| [waku-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.png)          | [waku-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.png)          |
+| [waku-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.svg)          | [waku-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -104,3 +104,5 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
+
+[Waku Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/17Yl0dImUuthwJ5Dxk56GBMzhaUjoMeztGvXTMyQ8xj8/edit#slide=id.g1589a09288c_0_102)
