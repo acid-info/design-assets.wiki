@@ -10,7 +10,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Codex mark. Our
 
 ## Primary Mark
 
-| ![Codex primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-black.png)  | ![Codex primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-white.png)  |
+| ![Codex primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-notion-black.svg)  | ![Codex primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-notion-white.svg)  |
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Codex primary mark - black                                                                                              | Codex primary mark - white                                                                                              |
 | [codex-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-black.png) | [codex-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-white.png) |
