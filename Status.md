@@ -2,7 +2,7 @@
 
 ### Choosing the right mark
 
-Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup. Finally, we have created lockups for use in small applications, where simply shrinking down will make the features illegible. Only use these lockups (the name includes the prefix ‘small’) for sizes below 40px.
+Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup.
 
 Please do not edit, change, distort, recolor, or reconfigure the Status mark. Our mark is the primary brand element on our own properties, such as our websites and products.
 
@@ -10,7 +10,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Status mark. Ou
 
 ## Primary Mark
 
-| ![Status primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-black.png)  | ![Status primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-white.png)  |
+| ![Status primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-display-black.svg)  | ![Status primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-display-white.svg)  |
 | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Status primary mark - black                                                                                                | Status primary mark - white                                                                                                |
 | [status-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-black.png) | [status-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-white.png) |
@@ -24,13 +24,13 @@ Please do not edit, change, distort, recolor, or reconfigure the Status mark. Ou
 
 ## Lockup - Vertical
 
-When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
+When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Status lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.png) | ![Status lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.png) |
-| --------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Status lockup - vertical - black                                                                                                  | Status lockup - vertical - white                                                                                                  |
-| [status-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.png)  | [status-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.png)  |
-| [status-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.svg)  | [status-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.svg)  |
+| ![Status lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-display-black.svg) | ![Status lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-display-white.svg) |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Status lockup - vertical - black                                                                                                          | Status lockup - vertical - white                                                                                                          |
+| [status-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.png)          | [status-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.png)          |
+| [status-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.svg)          | [status-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Status lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.png) | ![Status lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.png) |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Status lockup mark - horizontal - black                                                                                               | Status lockup mark - horizontal - white                                                                                               |
-| [status-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.png)  | [status-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.png)  |
-| [status-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.svg)  | [status-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.svg)  |
+| ![Status lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-display-black.svg) | ![Status lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-display-white.svg) |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Status lockup mark - horizontal - black                                                                                                       | Status lockup mark - horizontal - white                                                                                                       |
+| [status-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.png)          | [status-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.png)          |
+| [status-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.svg)          | [status-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -104,3 +104,5 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
+
+[Status Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1Yg36Q8Dkb-r6uVZe4gpwOkZu2p9YZK_ypBJJ-rcgeV8/edit#slide=id.g157dfb1377b_0_116)
