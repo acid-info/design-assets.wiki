@@ -2,7 +2,7 @@
 
 ### Choosing the right mark
 
-Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup. Finally, we have created lockups for use in small applications, where simply shrinking down will make the features illegible. Only use these lockups (the name includes the prefix ‘small’) for sizes below 40px.
+Our mark is the primary brand element on our own properties, such as our websites and products. Here it can stand on its own. A simple bold mark can make a powerful statement. When our brand is represented in other contexts, throughout the web or in products we do not own, it is usually best to use a lockup.
 
 Please do not edit, change, distort, recolor, or reconfigure the Nimbus mark. Our mark is the primary brand element on our own properties, such as our websites and products.
 
@@ -10,7 +10,7 @@ Please do not edit, change, distort, recolor, or reconfigure the Nimbus mark. Ou
 
 ## Primary Mark
 
-| ![Nimbus primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-mark-primary-black.png)  | ![Nimbus primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-mark-primary-white.png)  |
+| ![Nimbus primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-mark-display-black.svg)  | ![Nimbus primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-mark-display-white.svg)  |
 | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Nimbus primary mark - black                                                                                                | Nimbus primary mark - white                                                                                                |
 | [nimbus-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-mark-primary-black.png) | [nimbus-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-mark-primary-white.png) |
@@ -24,13 +24,13 @@ Please do not edit, change, distort, recolor, or reconfigure the Nimbus mark. Ou
 
 ## Lockup - Vertical
 
-When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used arranged horizontally in a line.
+When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Nimbus lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-black.png) | ![Nimbus lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-white.png) |
-| --------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Nimbus lockup - vertical - black                                                                                                  | Nimbus lockup - vertical - white                                                                                                  |
-| [nimbus-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-black.png)  | [nimbus-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-white.png)  |
-| [nimbus-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-black.svg)  | [nimbus-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-white.svg)  |
+| ![Nimbus lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-display-black.svg) | ![Nimbus lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-display-white.svg) |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Nimbus lockup - vertical - black                                                                                                          | Nimbus lockup - vertical - white                                                                                                          |
+| [nimbus-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-black.png)          | [nimbus-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-white.png)          |
+| [nimbus-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-black.svg)          | [nimbus-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Nimbus lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-black.png) | ![Nimbus lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-white.png) |
-| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| Nimbus lockup mark - horizontal - black                                                                                               | Nimbus lockup mark - horizontal - white                                                                                               |
-| [nimbus-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-black.png)  | [nimbus-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-white.png)  |
-| [nimbus-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-black.svg)  | [nimbus-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-white.svg)  |
+| ![Nimbus lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-display-black.svg) | ![Nimbus lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-display-white.svg) |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nimbus lockup mark - horizontal - black                                                                                                       | Nimbus lockup mark - horizontal - white                                                                                                       |
+| [nimbus-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-black.png)          | [nimbus-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-white.png)          |
+| [nimbus-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-black.svg)          | [nimbus-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/nimbus/nimbus-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -104,3 +104,5 @@ Our asset library will be more robust in the future, but the images below are br
 
 Copy and save as a new presentation with a new title if you plan to make one from the template.
 Also, make sure to check the Layout pull-down for all the placeholder goodies.
+
+[Nimbus Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1svUfchKSXy1AS8rpeVjO719AkX2qR-wYy3SHTWW6Y1A/edit#slide=id.g11df1753221_0_0)
