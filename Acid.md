@@ -90,11 +90,11 @@ Our asset library will be more robust in the future, but the images below are br
 
 | ![acid-link-preview](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Linkpreview-1600x800.png) |
 | ---------------------------------------------------------------------------------------------------------------------- |
-| Acid Link Preview                                                                                                      |
+| [acid-link-preview](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Linkpreview-1600x800.png)                                                                                             |
 
 | ![acid-google-form](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Google-Form-Banner-Acid-Mark-1600x800.png) |
 | --------------------------------------------------------------------------------------------------------------------------------- |
-| Acid Google Form                                                                                                                  |
+| [acid-google-form](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Google-Form-Banner-Acid-Mark-1600x800.png)                                                                                                               |
 
 <br/>
 
