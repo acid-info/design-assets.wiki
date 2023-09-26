@@ -10,11 +10,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Acid mark. Our 
 
 ## Primary Mark
 
-| ![Acid primary mark - black](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Mark-Black.svg)  | ![Acid primary mark - white](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Mark-White.svg)  |
+| ![Acid primary mark - black](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Mark-Black.svg)  | ![Acid primary mark - white](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Mark-White.svg)  |
 | --------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | Acid primary mark - black                                                                                             | Acid primary mark - white                                                                                             |
-| [Acid-mark-primary-Black.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Mark-Black.png) | [Acid-mark-primary-White.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Mark-White.png) |
-| [Acid-mark-primary-Black.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Mark-Black.svg) | [Acid-mark-primary-White.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Mark-White.svg) |
+| [Acid-mark-primary-Black.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Mark-Black.png) | [Acid-mark-primary-White.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Mark-White.png) |
+| [Acid-mark-primary-Black.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Mark-Black.svg) | [Acid-mark-primary-White.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Mark-White.svg) |
 
 <br/>
 
@@ -26,13 +26,13 @@ Please do not edit, change, distort, recolor, or reconfigure the Acid mark. Our 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Acid lockup - vertical - black](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-S-Black.svg)  | ![Acid lockup - vertical - white](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-S-White.svg)  |
+| ![Acid lockup - vertical - black](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-S-Black.svg)  | ![Acid lockup - vertical - white](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-S-White.svg)  |
 | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | Acid lockup - vertical - black                                                                                                 | Acid lockup - vertical - white                                                                                                 |
-| [Acid-Lockup-Vertical-S-Black.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-S-Black.png) | [Acid-Lockup-Vertical-S-White.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-S-White.png) |
-| [Acid-Lockup-Vertical-S-Black.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-S-Black.svg) | [Acid-Lockup-Vertical-S-White.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-S-White.svg) |
-| [Acid-Lockup-Vertical-L-Black.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-L-Black.png) | [Acid-Lockup-Vertical-L-White.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-L-White.png) |
-| [Acid-Lockup-Vertical-L-Black.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-L-Black.svg) | [Acid-Lockup-Vertical-L-White.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-L-White.svg) |
+| [Acid-Lockup-Vertical-S-Black.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-S-Black.png) | [Acid-Lockup-Vertical-S-White.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-S-White.png) |
+| [Acid-Lockup-Vertical-S-Black.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-S-Black.svg) | [Acid-Lockup-Vertical-S-White.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-S-White.svg) |
+| [Acid-Lockup-Vertical-L-Black.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-L-Black.png) | [Acid-Lockup-Vertical-L-White.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-L-White.png) |
+| [Acid-Lockup-Vertical-L-Black.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-L-Black.svg) | [Acid-Lockup-Vertical-L-White.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-L-White.svg) |
 
 <br/>
 
@@ -44,13 +44,13 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Acid lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Small.svg)  | ![Acid lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Small-White.svg)  |
+| ![Acid lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Small.svg)  | ![Acid lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Small-White.svg)  |
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | Acid lockup mark - horizontal - black                                                                                                     | Acid lockup mark - horizontal - white                                                                                                           |
-| [Acid-Lockup-Horizontal-S-Black.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Small.png) | [Acid-Lockup-Horizontal-S-White.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Small-White.png) |
-| [Acid-Lockup-Horizontal-S-Black.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Small.svg) | [Acid-Lockup-Horizontal-S-White.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Small-White.svg) |
-| [Acid-Lockup-Horizontal-L-Black.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Large.png) | [Acid-Lockup-Horizontal-L-White.png](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Large-White.png) |
-| [Acid-Lockup-Horizontal-L-Black.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Large.svg) | [Acid-Lockup-Horizontal-L-White.svg](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Lockup-Horizontal-Large-White.svg) |
+| [Acid-Lockup-Horizontal-S-Black.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Small.png) | [Acid-Lockup-Horizontal-S-White.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Small-White.png) |
+| [Acid-Lockup-Horizontal-S-Black.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Small.svg) | [Acid-Lockup-Horizontal-S-White.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Small-White.svg) |
+| [Acid-Lockup-Horizontal-L-Black.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Large.png) | [Acid-Lockup-Horizontal-L-White.png](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Large-White.png) |
+| [Acid-Lockup-Horizontal-L-Black.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Large.svg) | [Acid-Lockup-Horizontal-L-White.svg](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Lockup-Horizontal-Large-White.svg) |
 
 <br/>
 
@@ -88,13 +88,13 @@ Hierarchy is determined by the placement order, the most important being left in
 
 Our asset library will be more robust in the future, but the images below are branded avatars social accounts, followed by a preview of how they will look on Twitter.
 
-| ![acid-link-preview](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Linkpreview-1600x800.png) |
+| ![acid-link-preview](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Linkpreview-1600x800.png) |
 | ---------------------------------------------------------------------------------------------------------------------- |
-| [acid-link-preview](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Acid-Linkpreview-1600x800.png)                                                                                             |
+| [acid-link-preview](https://github.com/acid-info/design-assets/blob/master/acid/Acid-Linkpreview-1600x800.png)                                                                                             |
 
-| ![acid-google-form](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Google-Form-Banner-Acid-Mark-1600x800.png) |
+| ![acid-google-form](https://github.com/acid-info/design-assets/blob/master/acid/Google-Form-Banner-Acid-Mark-1600x800.png) |
 | --------------------------------------------------------------------------------------------------------------------------------- |
-| [acid-google-form](https://github.com/acid-info/design-assets/blob/add-acid-info/acid/Google-Form-Banner-Acid-Mark-1600x800.png)                                                                                                               |
+| [acid-google-form](https://github.com/acid-info/design-assets/blob/master/acid/Google-Form-Banner-Acid-Mark-1600x800.png)                                                                                                               |
 
 <br/>
 
