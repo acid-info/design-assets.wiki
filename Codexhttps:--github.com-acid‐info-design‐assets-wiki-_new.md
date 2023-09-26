@@ -10,11 +10,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Codex mark. Our
 
 ## Primary Mark
 
-| ![Codex primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-display-black.svg)  | ![Codex primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-display-white.svg)  |
+| ![Codex primary mark - black](https://github.com/acid-info/design-assets/blob/master/codex/codex-mark-display-black.svg)  | ![Codex primary mark - white](https://github.com/acid-info/design-assets/blob/master/codex/codex-mark-display-white.svg)  |
 | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Codex primary mark - black                                                                                              | Codex primary mark - white                                                                                              |
-| [codex-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-black.png) | [codex-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-white.png) |
-| [codex-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-black.svg) | [codex-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-mark-primary-white.svg) |
+| [codex-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-mark-primary-black.png) | [codex-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-mark-primary-white.png) |
+| [codex-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-mark-primary-black.svg) | [codex-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-mark-primary-white.svg) |
 
 <br/>
 
@@ -26,11 +26,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Codex mark. Our
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Codex lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-display-black.svg) | ![Codex lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-display-white.svg) |
+| ![Codex lockup - vertical - black](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-vertical-display-black.svg) | ![Codex lockup - vertical - white](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-vertical-display-white.svg) |
 | -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
 | Codex lockup - vertical - black                                                                                                        | Codex lockup - vertical - white                                                                                                        |
-| [codex-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.png)          | [codex-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.png)          |
-| [codex-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-black.svg)          | [codex-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-vertical-white.svg)          |
+| [codex-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-vertical-black.png)          | [codex-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-vertical-white.png)          |
+| [codex-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-vertical-black.svg)          | [codex-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-display-black.svg) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-display-white.svg) |
+| ![Codex lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-horizontal-display-black.svg) | ![Codex lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-horizontal-display-white.svg) |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
 | Codex lockup mark - horizontal - black                                                                                                     | Codex lockup mark - horizontal - white                                                                                                     |
-| [codex-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.png)          | [codex-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.png)          |
-| [codex-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-black.svg)          | [codex-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-lockup-horizontal-white.svg)          |
+| [codex-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-horizontal-black.png)          | [codex-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-horizontal-white.png)          |
+| [codex-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-horizontal-black.svg)          | [codex-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -60,7 +60,7 @@ When placing the logo, it's important that it's given enough space from other el
 
 If you need to define the unit of space, the best way is to measure the bottom of any given mark to the edge of the image or the baseline of the logotype in the lockup to the bottom edge of the image. This unit is the same across all of our marks.
 
-![codex-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-guide-clearspace-mark.png)
+![codex-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-guide-clearspace-mark.png)
 
 <br/>
 
@@ -86,13 +86,13 @@ Hierarchy is determined by the placement order, the most important being left in
 
 Our asset library will be more robust in the future, but the images below are branded avatars social accounts, followed by a preview of how they will look on Twitter.
 
-![twitter-preview-codex.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-preview-twitter.png)
+![twitter-preview-codex.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-preview-twitter.png)
 
-| ![Codex primary avatar](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-avatar-twitter-white.png)          | ![Codex primary banner](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-banner-twitter-black.png)          |
+| ![Codex primary avatar](https://github.com/acid-info/design-assets/blob/master/codex/codex-avatar-twitter-white.png)          | ![Codex primary banner](https://github.com/acid-info/design-assets/blob/master/codex/codex-banner-twitter-black.png)          |
 | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
 | Codex primary avatar                                                                                                        | Codex primary banner                                                                                                        |
-| [codex-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-avatar-twitter-white.svg) | [codex-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-banner-twitter-black.png) |
-| [codex-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/wiki/codex/codex-avatar-twitter-white.png) |
+| [codex-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/master/codex/codex-avatar-twitter-white.svg) | [codex-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-banner-twitter-black.png) |
+| [codex-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/master/codex/codex-avatar-twitter-white.png) |
 
 <br/>
 
