@@ -10,11 +10,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Waku mark. Our 
 
 ## Primary Mark
 
-| ![Waku primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-display-black.svg)  | ![Waku primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-display-white.svg)  |
+| ![Waku primary mark - black](https://github.com/acid-info/design-assets/blob/master/waku/waku-mark-display-black.svg)  | ![Waku primary mark - white](https://github.com/acid-info/design-assets/blob/master/waku/waku-mark-display-white.svg)  |
 | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | Waku primary mark - black                                                                                            | Waku primary mark - white                                                                                            |
-| [waku-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-black.png) | [waku-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-white.png) |
-| [waku-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-black.svg) | [waku-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-mark-primary-white.svg) |
+| [waku-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-mark-primary-black.png) | [waku-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-mark-primary-white.png) |
+| [waku-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-mark-primary-black.svg) | [waku-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-mark-primary-white.svg) |
 
 <br/>
 
@@ -26,11 +26,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Waku mark. Our 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Waku lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-display-black.svg) | ![Waku lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-display-white.svg) |
+| ![Waku lockup - vertical - black](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-vertical-display-black.svg) | ![Waku lockup - vertical - white](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-vertical-display-white.svg) |
 | ----------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
 | Waku lockup - vertical - black                                                                                                      | Waku lockup - vertical - white                                                                                                      |
-| [waku-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.png)          | [waku-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.png)          |
-| [waku-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-black.svg)          | [waku-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-vertical-white.svg)          |
+| [waku-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-vertical-black.png)          | [waku-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-vertical-white.png)          |
+| [waku-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-vertical-black.svg)          | [waku-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Waku lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-display-black.svg) | ![Waku lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-display-white.svg) |
+| ![Waku lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-horizontal-display-black.svg) | ![Waku lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-horizontal-display-white.svg) |
 | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
 | Waku lockup mark - horizontal - black                                                                                                   | Waku lockup mark - horizontal - white                                                                                                   |
-| [waku-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.png)          | [waku-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.png)          |
-| [waku-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-black.svg)          | [waku-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-lockup-horizontal-white.svg)          |
+| [waku-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-horizontal-black.png)          | [waku-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-horizontal-white.png)          |
+| [waku-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-horizontal-black.svg)          | [waku-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -60,7 +60,7 @@ When placing the logo, it's important that it's given enough space from other el
 
 If you need to define the unit of space, the best way is to measure the bottom of any given mark to the edge of the image or the baseline of the logotype in the lockup to the bottom edge of the image. This unit is the same across all of our marks.
 
-![waku-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-guide-clearspace-mark.png)
+![waku-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-guide-clearspace-mark.png)
 
 <br/>
 
@@ -86,13 +86,13 @@ Hierarchy is determined by the placement order, the most important being left in
 
 Our asset library will be more robust in the future, but the images below are branded avatars social accounts, followed by a preview of how they will look on Twitter.
 
-![twitter-preview-waku.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-preview-twitter.png)
+![twitter-preview-waku.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-preview-twitter.png)
 
-| ![Waku primary avatar](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-avatar-twitter-white.png)          | ![Waku primary banner](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-banner-twitter-black.png)          |
+| ![Waku primary avatar](https://github.com/acid-info/design-assets/blob/master/waku/waku-avatar-twitter-white.png)          | ![Waku primary banner](https://github.com/acid-info/design-assets/blob/master/waku/waku-banner-twitter-black.png)          |
 | ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
 | Waku primary avatar                                                                                                      | Waku primary banner                                                                                                      |
-| [waku-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-avatar-twitter-white.svg) | [waku-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-banner-twitter-black.png) |
-| [waku-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/wiki/waku/waku-avatar-twitter-white.png) |
+| [waku-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/master/waku/waku-avatar-twitter-white.svg) | [waku-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-banner-twitter-black.png) |
+| [waku-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/master/waku/waku-avatar-twitter-white.png) |
 
 <br/>
 
