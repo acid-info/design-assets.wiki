@@ -10,11 +10,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Status mark. Ou
 
 ## Primary Mark
 
-| ![Status primary mark - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-display-black.svg)  | ![Status primary mark - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-display-white.svg)  |
+| ![Status primary mark - black](https://github.com/acid-info/design-assets/blob/master/status/status-mark-display-black.svg)  | ![Status primary mark - white](https://github.com/acid-info/design-assets/blob/master/status/status-mark-display-white.svg)  |
 | -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
 | Status primary mark - black                                                                                                | Status primary mark - white                                                                                                |
-| [status-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-black.png) | [status-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-white.png) |
-| [status-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-black.svg) | [status-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-mark-primary-white.svg) |
+| [status-mark-primary-black.png](https://github.com/acid-info/design-assets/blob/master/status/status-mark-primary-black.png) | [status-mark-primary-white.png](https://github.com/acid-info/design-assets/blob/master/status/status-mark-primary-white.png) |
+| [status-mark-primary-black.svg](https://github.com/acid-info/design-assets/blob/master/status/status-mark-primary-black.svg) | [status-mark-primary-white.svg](https://github.com/acid-info/design-assets/blob/master/status/status-mark-primary-white.svg) |
 
 <br/>
 
@@ -26,11 +26,11 @@ Please do not edit, change, distort, recolor, or reconfigure the Status mark. Ou
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
 
-| ![Status lockup - vertical - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-display-black.svg) | ![Status lockup - vertical - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-display-white.svg) |
+| ![Status lockup - vertical - black](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-vertical-display-black.svg) | ![Status lockup - vertical - white](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-vertical-display-white.svg) |
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | Status lockup - vertical - black                                                                                                          | Status lockup - vertical - white                                                                                                          |
-| [status-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.png)          | [status-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.png)          |
-| [status-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-black.svg)          | [status-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-vertical-white.svg)          |
+| [status-lockup-vertical-black.png](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-vertical-black.png)          | [status-lockup-vertical-white.png](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-vertical-white.png)          |
+| [status-lockup-vertical-black.svg](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-vertical-black.svg)          | [status-lockup-vertical-white.svg](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-vertical-white.svg)          |
 
 <br/>
 
@@ -42,11 +42,11 @@ When we represent our brand throughout the web or in products we do not own, it 
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These horizontal lockups are best used stacked vertically.
 
-| ![Status lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-display-black.svg) | ![Status lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-display-white.svg) |
+| ![Status lockup - horizontal - black](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-horizontal-display-black.svg) | ![Status lockup - horizontal - white](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-horizontal-display-white.svg) |
 | --------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | Status lockup mark - horizontal - black                                                                                                       | Status lockup mark - horizontal - white                                                                                                       |
-| [status-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.png)          | [status-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.png)          |
-| [status-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-black.svg)          | [status-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-lockup-horizontal-white.svg)          |
+| [status-lockup-horizontal-black.png](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-horizontal-black.png)          | [status-lockup-horizontal-white.png](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-horizontal-white.png)          |
+| [status-lockup-horizontal-black.svg](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-horizontal-black.svg)          | [status-lockup-horizontal-white.svg](https://github.com/acid-info/design-assets/blob/master/status/status-lockup-horizontal-white.svg)          |
 
 <br/>
 
@@ -60,7 +60,7 @@ When placing the logo, it's important that it's given enough space from other el
 
 If you need to define the unit of space, the best way is to measure the bottom of any given mark to the edge of the image or the baseline of the logotype in the lockup to the bottom edge of the image. This unit is the same across all of our marks.
 
-![status-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-guide-clearspace-mark.png)
+![status-guide-clearspace-mark.png](https://github.com/acid-info/design-assets/blob/master/status/status-guide-clearspace-mark.png)
 
 <br/>
 
@@ -86,13 +86,13 @@ Hierarchy is determined by the placement order, the most important being left in
 
 Our asset library will be more robust in the future, but the images below are branded avatars social accounts, followed by a preview of how they will look on Twitter.
 
-![twitter-preview-status.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-preview-twitter.png)
+![twitter-preview-status.png](https://github.com/acid-info/design-assets/blob/master/status/status-preview-twitter.png)
 
-| ![Status primary avatar](https://github.com/acid-info/design-assets/blob/wiki/status/status-avatar-twitter-white.png)          | ![Status primary banner](https://github.com/acid-info/design-assets/blob/wiki/status/status-banner-twitter-black.png)          |
+| ![Status primary avatar](https://github.com/acid-info/design-assets/blob/master/status/status-avatar-twitter-white.png)          | ![Status primary banner](https://github.com/acid-info/design-assets/blob/master/status/status-banner-twitter-black.png)          |
 | ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | Status primary avatar                                                                                                          | Status primary banner                                                                                                          |
-| [status-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/wiki/status/status-avatar-twitter-white.svg) | [status-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-banner-twitter-black.png) |
-| [status-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/wiki/status/status-avatar-twitter-white.png) |
+| [status-avatar-twitter-white.svg](https://github.com/acid-info/design-assets/blob/master/status/status-avatar-twitter-white.svg) | [status-banner-twitter-black.png](https://github.com/acid-info/design-assets/blob/master/status/status-banner-twitter-black.png) |
+| [status-avatar-twitter-white.png](https://github.com/acid-info/design-assets/blob/master/status/status-avatar-twitter-white.png) |
 
 <br/>
 
