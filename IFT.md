@@ -22,6 +22,20 @@ Please do not edit, change, distort, recolor, or reconfigure the IFT mark. Our m
 
 <br/>
 
+## Lockup
+
+| ![IFT lockup - black](https://github.com/acid-info/design-assets/blob/master/IFT/IFT-lockup-black.svg)  | ![IFT lockup - white](https://github.com/acid-info/design-assets/blob/master/IFT/IFT-lockup-white.svg)  |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| IFT lockup - black                                                                                      | IFT lockup - white                                                                                      |
+| [IFT-lockup-black.png](https://github.com/acid-info/design-assets/blob/master/IFT/IFT-lockup-black.png) | [IFT-lockup-white.png](https://github.com/acid-info/design-assets/blob/master/IFT/IFT-lockup-white.png) |
+| [IFT-lockup-black.svg](https://github.com/acid-info/design-assets/blob/master/IFT/IFT-lockup-black.svg) | [IFT-lockup-white.svg](https://github.com/acid-info/design-assets/blob/master/IFT/IFT-lockup-white.svg) |
+
+<br/>
+
+---
+
+<br/>
+
 ## Vertical
 
 When we represent our brand throughout the web or in products we do not own, it is usually best to use a lockup. These vertical lockups are best used arranged horizontally in a line.
