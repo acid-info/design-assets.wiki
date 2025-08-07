@@ -65,3 +65,12 @@ When we represent our brand throughout the web or in products we do not own, it 
 <br/>
 
 ---
+
+<br/>
+
+# Presentation Template
+
+Copy and save as a new presentation with a new title if you plan to make one from the template.
+Also, make sure to check the Layout pull-down for all the placeholder goodies.
+
+[IFT Presentation Template MAKE A COPY](https://docs.google.com/presentation/d/1YGx_m-_pj3aRb5-HsGtD5BR-BTTrygvxEzo-tljaQFE/edit?slide=id.g158930d3f51_0_105#slide=id.g158930d3f51_0_105)
