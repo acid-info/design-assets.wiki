@@ -98,13 +98,3 @@ Our asset library will be more robust in the future, but the images below are br
 
 <br/>
 
----
-
-<br/>
-
-# Presentation Template
-
-Copy and save as a new presentation with a new title if you plan to make one from the template.
-Also, make sure to check the Layout pull-down for all the placeholder goodies.
-
-[Acid Presentation Template MAKE A COPY](https://drive.google.com/drive/folders/1vXP3d5WMLRcu7uzHsEVtCq2ItpRV5OM2?usp=share_link)
